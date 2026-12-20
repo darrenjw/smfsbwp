@@ -16,7 +16,7 @@ The book has ISBN-13: **9781041231509**.
   * [SBML-shorthand](https://github.com/darrenjw/sbml-sh) (Python translation scripts)
   * [R-smfsb](Software.md#r-package---smfsb) (main R package)
   * [scala-smfsb](https://github.com/darrenjw/scala-smfsb) (Scala library)
-* [Models](models/) - Models described in the book, in [SBML](http://sbml.org/Main_Page) and [SBML-shorthand](https://github.com/darrenjw/sbml-sh)
+* [Models](models/) - Models described in the book, in [SBML](http://sbml.org/) and [SBML-shorthand](https://github.com/darrenjw/sbml-sh)
 * [Chapter notes](ChapterNotes.md) including web links
   * [Chapter 1: Introduction to biological modelling](ChapterNotes.md#chapter-1-introduction-to-biological-modelling)
   * [Chapter 2: Representation of biochemical networks](ChapterNotes.md#chapter-2-representation-of-biochemical-networks)
