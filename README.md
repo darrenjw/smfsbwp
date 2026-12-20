@@ -25,11 +25,11 @@ The book has ISBN-13: **9781041231509**.
   * [Chapter 5: Markov processes](ChapterNotes.md#chapter-5-markov-processes)
   * [Chapter 6: Chemical and biochemical kinetics](ChapterNotes.md#chapter-6-chemical-and-biochemical-kinetics)
   * [Chapter 7: Case studies](ChapterNotes.md#chapter-7-case-studies)
-  * [Chapter 8: Beyond the Gillespie algorithm](ChapterNotes.md#chapter-8-beyond-the-gillespie-algorithm)
+  * [Chapter 8: Fast exact and approximate simulation algorithms](ChapterNotes.md#chapter-8-fast-exact-and-approximate-simulation-algorithms)
   * [Chapter 9: Spatially extended systems](ChapterNotes.md#chapter-9-spatially-extended-systems)
   * [Chapter 10: Bayesian inference and MCMC](ChapterNotes.md#chapter-10-bayesian-inference-and-mcmc)
   * [Chapter 11: Inference for stochastic kinetic models](ChapterNotes.md#chapter-11-inference-for-stochastic-kinetic-models)
-  * [Chapter 12: Conclusions](ChapterNotes.md#chapter-12-conclusions)
-  * [Chapter 12: Conclusions](ChapterNotes.md#chapter-12-conclusions)
+  * [Chapter 12: Stochastic epidemic models](ChapterNotes.md#chapter-12-stochastic-epidemic-models)
+  * [Chapter 13: Conclusions](ChapterNotes.md#chapter-13-conclusions)
 * Note that you may wish to [download a copy of this repo](https://github.com/darrenjw/smfsbwp/archive/master.zip) (or clone it) for off-line use
 
