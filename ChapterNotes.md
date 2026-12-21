@@ -180,7 +180,7 @@ Code, software and other web links, by chapter
 -   The main functions used in this chapter: `pf_marginal_ll`, `metropolis_hastings`, `abc_run` and `abc_smc` are included (and documented) in the `smfsb` and `jsmfsb` packages. A separate `mcmc_summary` function is included in the demo directory of the relevant package (since it has an additional dependence on `matplotlib`).
 
 **Software**
--   [scala-smfsb](https://github.com/darrenjw/scala-smfsb) - Scala library re-implementing the functionality of the `smfsb` R package in a fast, efficient, compiled, strongly typed functional programming language - includes inference algorithms
+-   [scala-smfsb](https://github.com/darrenjw/scala-smfsb) - Scala library re-implementing the functionality of the `smfsb` package in a fast, efficient, compiled, strongly typed functional programming language - includes inference algorithms
 
 **Web links**
 -   Darren Wilkinson's [publication list](https://darrenjw.github.io/work/research/publications/)
