@@ -203,6 +203,10 @@ Code, software and other web links, by chapter
 
 ### Chapter 12: Stochastic epidemic models
 
+**Code**
+- SIR model ([SBML](models/sir.xml), [SBML-shorthand](model/sir.mod))
+- SEIR model ([SBML](models/seir.xml), [SBML-shorthand](model/seir.mod))
+
 **Web links**
 - [Wikipedia](https://en.wikipedia.org/): [Mathematical modelling of infectious diseases](https://en.wikipedia.org/wiki/Mathematical_modelling_of_infectious_diseases), [Compartmental models (epidemiology)](https://en.wikipedia.org/wiki/Compartmental_models_(epidemiology)), [Kermack–McKendrick theory](https://en.wikipedia.org/wiki/Kermack%E2%80%93McKendrick_theory)
 
