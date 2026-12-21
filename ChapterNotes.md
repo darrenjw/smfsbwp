@@ -84,6 +84,7 @@ Code, software and other web links, by chapter
 **Code**
 -   The main Python functions used in this chapter: `fmc`, `cfmc`, `imdeath`
     and `rdiff`, are included (and documented) in the `smfsb` Python package
+-   [python-smfsb](https://github.com/darrenjw/python-smfsb) - the Python `smfsb` package
 -   Gene activation example ([SBML](models/ch05-act.xml),
     [SBML-shorthand](models/ch05-act.mod))
 -   Immigration-death example ([SBML](models/ch05-imdeath.xml),
@@ -152,6 +153,8 @@ Code, software and other web links, by chapter
 -   The main R functions used in this chapter: `step_gillespie_1d`, `sim_time_series_1d`, `step_cle_1d`, `step_gillespie_2d`, `sim_time_series_2d`, `step_cle_2d` are included (and documented) in the `smfsb` package
  
 **Software**
+-   [jax-smfsb](https://github.com/darrenjw/jax-smfsb) - the `jsmfsb` package - for Python and JAX
+-   [JAX](https://docs.jax.dev/) - high performance array computing for Python
 -   [MesoRD](http://mesord.sourceforge.net/)
 -   [Smoldyn](http://www.smoldyn.org/)
 
@@ -160,34 +163,35 @@ Code, software and other web links, by chapter
 
 **Code**
 -   The main functions used in this chapter: `norm_gibbs`, `metrop`, `metropolis_hastings` and `abc_run`
-    are included (and documented) in the `smfsb`package
+    are included (and documented) in the `smfsb` and `jsmfsb` packages
 
 **Software**
+-   [PyMC](https://www.pymc.io/)
+-   [NumPyro](https://num.pyro.ai/)
 -   [JAGS](http://sourceforge.net/projects/mcmc-jags/)
     to JAGS)
--   [Stan](http://mc-stan.org/) ([pystan](http://mc-stan.org/pystan/))
--   [OpenBugs](http://www.openbugs.net/w/FrontPage)
--   [WinBUGS](https://www.mrc-bsu.cam.ac.uk/software/bugs/the-bugs-project-winbugs/)
-
-**Web links**
--   [Bayesian inference and R](http://cran.r-project.org/web/views/Bayesian.html) (Task view from CRAN)
+-   [Stan](http://mc-stan.org/) ([CmdStanPy](https://mc-stan.org/cmdstanpy/), [PyStan](https://pystan.readthedocs.io/))
+-   [Blackjax](https://blackjax-devs.github.io/blackjax/)
 
 
 ### Chapter 11: Inference for stochastic kinetic models
 
 **Code**
--   The main R functions used in this chapter: `pfMLLik`, `as.timedData`, `metropolisHastings`, `mcmcSummary`, `abcRun` and `abcSmc` are included (and documented) in the `smfsb` R
-    package described above. A pMCMC demo can be run with
-    `demo("PMCMC")`.
+-   The main functions used in this chapter: `pf_marginal_ll`, `metropolis_hastings`, `abc_run` and `abc_smc` are included (and documented) in the `smfsb` and `jsmfsb` packages. A separate `mcmc_summary` function is included in the demo directory of the relevant package (since it has an additional dependence on `matplotlib`).
 
 **Software**
 -   [scala-smfsb](https://github.com/darrenjw/scala-smfsb) - Scala library re-implementing the functionality of the `smfsb` R package in a fast, efficient, compiled, strongly typed functional programming language - includes inference algorithms
 
 **Web links**
--   Darren Wilkinson's [publication list](https://www.staff.ncl.ac.uk/d.j.wilkinson/research/publications/index.html)
+-   Darren Wilkinson's [publication list](https://darrenjw.github.io/work/research/publications/)
 
 
-### Chapter 12: Conclusions
+### Chapter 12: Stochastic epidemic models
+
+**Web links**
+- [Wikipedia](https://en.wikipedia.org/): [Mathematical modelling of infectious diseases](https://en.wikipedia.org/wiki/Mathematical_modelling_of_infectious_diseases), [Compartmental models (epidemiology)](https://en.wikipedia.org/wiki/Compartmental_models_(epidemiology)), [Kermack–McKendrick theory](https://en.wikipedia.org/wiki/Kermack%E2%80%93McKendrick_theory)
+
+### Chapter 13: Conclusions
 
 **Web links**
 -   [Darren Wilkinson's blog](http://darrenjw.wordpress.com/)
