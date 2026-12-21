@@ -140,7 +140,7 @@ Code, software and other web links, by chapter
 -   lambda-phage model ([SBML](models/ch07-lambda.xml),
     [SBML-shorthand](models/ch07-lambda.mod))
 
-### Chapter 8: Fast and approximate simulation algorithms
+### Chapter 8: Fast exact and approximate simulation algorithms
 
 **Code**
 -   The main R functions used in this chapter: `step_frm`, `step_pts`, and
