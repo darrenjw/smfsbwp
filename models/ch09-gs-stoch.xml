@@ -1,0 +1,92 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<sbml xmlns="http://www.sbml.org/sbml/level3/version1/core" level="3" version="1">
+  <model id="GS" name="Gray-Scott model - stochastic" substanceUnits="item" timeUnits="second" volumeUnits="litre" extentUnits="item">
+    <listOfCompartments>
+      <compartment id="Pop"/>
+    </listOfCompartments>
+    <listOfSpecies>
+      <species id="U" compartment="Pop" initialAmount="1000" hasOnlySubstanceUnits="true"/>
+      <species id="V" compartment="Pop" initialAmount="1000" hasOnlySubstanceUnits="true"/>
+    </listOfSpecies>
+    <listOfParameters>
+      <parameter id="N" value="1000"/>
+      <parameter id="a" value="0.037"/>
+      <parameter id="b" value="0.06"/>
+    </listOfParameters>
+    <listOfReactions>
+      <reaction id="DegradationU" reversible="false">
+        <listOfReactants>
+          <speciesReference species="U" stoichiometry="1"/>
+        </listOfReactants>
+        <kineticLaw>
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <apply>
+              <times/>
+              <apply>
+                <plus/>
+                <ci> a </ci>
+                <ci> b </ci>
+              </apply>
+              <ci> U </ci>
+            </apply>
+          </math>
+        </kineticLaw>
+      </reaction>
+      <reaction id="Production" reversible="false">
+        <listOfProducts>
+          <speciesReference species="V" stoichiometry="1"/>
+        </listOfProducts>
+        <kineticLaw>
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <apply>
+              <times/>
+              <ci> a </ci>
+              <ci> N </ci>
+            </apply>
+          </math>
+        </kineticLaw>
+      </reaction>
+      <reaction id="DegredationV" reversible="false">
+        <listOfReactants>
+          <speciesReference species="V" stoichiometry="1"/>
+        </listOfReactants>
+        <kineticLaw>
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <apply>
+              <times/>
+              <ci> a </ci>
+              <ci> V </ci>
+            </apply>
+          </math>
+        </kineticLaw>
+      </reaction>
+      <reaction id="Reaction" reversible="false">
+        <listOfReactants>
+          <speciesReference species="U" stoichiometry="2"/>
+          <speciesReference species="V" stoichiometry="1"/>
+        </listOfReactants>
+        <listOfProducts>
+          <speciesReference species="U" stoichiometry="3"/>
+        </listOfProducts>
+        <kineticLaw>
+          <math xmlns="http://www.w3.org/1998/Math/MathML">
+            <apply>
+              <divide/>
+              <apply>
+                <times/>
+                <ci> U </ci>
+                <ci> U </ci>
+                <ci> V </ci>
+              </apply>
+              <apply>
+                <times/>
+                <ci> N </ci>
+                <ci> N </ci>
+              </apply>
+            </apply>
+          </math>
+        </kineticLaw>
+      </reaction>
+    </listOfReactions>
+  </model>
+</sbml>

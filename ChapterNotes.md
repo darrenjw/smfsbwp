@@ -35,9 +35,11 @@ Code, software and other web links, by chapter
 -   [COPASI](http://www.copasi.org/)
 -   [SBML-shorthand](https://github.com/darrenjw/sbml-sh)
 -   [libSBML](http://sbml.org/Software/libSBML) - library for parsing and generating SBML
+-   [Antimony](https://github.com/sys-bio/antimony)
 
 **Web links**
 -   [Petri Nets World](http://www.informatik.uni-hamburg.de/TGI/PetriNets/)
+-   [Stochastic pi-calculus](https://web-archive.southampton.ac.uk/cmg.soton.ac.uk/research/categories/algorithms-and-computational-methods/stochastic-pi-calculus/)
 -   [Bio-PEPA](http://homepages.inf.ed.ac.uk/jeh/Bio-PEPA/biopepa.html)
 -   [SBML.org](http://www.sbml.org/)
 -   [SBML Documents](http://www.sbml.org/documents/)
@@ -82,7 +84,7 @@ Code, software and other web links, by chapter
 ### Chapter 5: Markov processes
 
 **Code**
--   The main Python functions used in this chapter: `fmc`, `cfmc`, `imdeath`
+-   The main Python functions used in this chapter: `rfmc`, `rcfmc`, `imdeath`
     and `rdiff`, are included (and documented) in the `smfsb` Python package
 -   [python-smfsb](https://github.com/darrenjw/python-smfsb) - the Python `smfsb` package
 -   Gene activation example ([SBML](models/ch05-act.xml),
@@ -143,8 +145,8 @@ Code, software and other web links, by chapter
 ### Chapter 8: Fast exact and approximate simulation algorithms
 
 **Code**
--   The main R functions used in this chapter: `step_frm`, `step_pts`, and
-    `step_cle` are included (and documented) in the `smfsb` package
+-   The main R functions used in this chapter: `step_first`, `step_poisson`,
+    `step_cle`, and `step_sde` are included (and documented) in the `smfsb` package
 
 
 ### Chapter 9: Spatially extended systems
@@ -155,8 +157,12 @@ Code, software and other web links, by chapter
 **Software**
 -   [jax-smfsb](https://github.com/darrenjw/jax-smfsb) - the `jsmfsb` package - for Python and JAX
 -   [JAX](https://docs.jax.dev/) - high performance array computing for Python
+-   [VisualPDE](https://visualpde.com/)
 -   [MesoRD](http://mesord.sourceforge.net/)
 -   [Smoldyn](http://www.smoldyn.org/)
+
+**Web links**
+-   [Wikipedia](https://en.wikipedia.org/): [Reaction–diffusion system](https://en.wikipedia.org/wiki/Reaction%E2%80%93diffusion_system)
 
 
 ### Chapter 10: Bayesian inference and MCMC
