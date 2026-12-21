@@ -11,7 +11,7 @@ The book has ISBN-13: **9781041231509**.
 ### Links
 
 * [Software](Software.md) - installing and running software associated with the book
-  * [python-smfsb](https://github.com/darrenjw/python-smfsb) (Python library, using numpy and scipy, with complete coverage of the book)
+  * [**python-smfsb**](https://github.com/darrenjw/python-smfsb) (Python library, using numpy and scipy, with complete coverage of the book)
   * [**jax-smfsb**](https://github.com/darrenjw/jax-smfsb) (Python library, using [JAX](https://jax.readthedocs.io/), with coverage of all main simulation and inference functions)
   * [SBML-shorthand](https://github.com/darrenjw/sbml-sh) (Python translation scripts)
   * [R-smfsb](Software.md#r-package---smfsb) (main R package)
