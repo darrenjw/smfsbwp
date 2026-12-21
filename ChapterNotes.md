@@ -148,9 +148,9 @@ Code, software and other web links, by chapter
 -   The main R functions used in this chapter: `step_first`, `step_poisson`,
     `step_cle`, and `step_sde` are included (and documented) in the `smfsb` package
 -   Gray-Scott (deterministic) ([SBML](models/ch09-gs-det.xml), [SBML-shorthand](models/ch09-gs-det.mod))
--   Gray-Scott (stochastic)
--   Schnakenberg (deterministic)
--   Schnakenberg (stochastic)
+-   Gray-Scott (stochastic) ([SBML](models/ch09-gs-stoch.xml), [SBML-shorthand](models/ch09-gs-stoch.mod))
+-   Schnakenberg (deterministic) ([SBML](models/ch09-sch-det.xml), [SBML-shorthand](models/ch09-sch-det.mod))
+-   Schnakenberg (stochastic) ([SBML](models/ch09-sch-stoch.xml), [SBML-shorthand](models/ch09-sch-stoch.mod))
 
 ### Chapter 9: Spatially extended systems
 
