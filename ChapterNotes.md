@@ -147,15 +147,15 @@ Code, software and other web links, by chapter
 **Code**
 -   The main R functions used in this chapter: `step_first`, `step_poisson`,
     `step_cle`, and `step_sde` are included (and documented) in the `smfsb` package
--   Gray-Scott (deterministic) ([SBML](models/ch09-gs-det.xml), [SBML-shorthand](models/ch09-gs-det.mod))
--   Gray-Scott (stochastic) ([SBML](models/ch09-gs-stoch.xml), [SBML-shorthand](models/ch09-gs-stoch.mod))
--   Schnakenberg (deterministic) ([SBML](models/ch09-sch-det.xml), [SBML-shorthand](models/ch09-sch-det.mod))
--   Schnakenberg (stochastic) ([SBML](models/ch09-sch-stoch.xml), [SBML-shorthand](models/ch09-sch-stoch.mod))
 
 ### Chapter 9: Spatially extended systems
 
 **Code**
 -   The main R functions used in this chapter: `step_gillespie_1d`, `sim_time_series_1d`, `step_cle_1d`, `step_gillespie_2d`, `sim_time_series_2d`, `step_cle_2d` are included (and documented) in the `smfsb` package
+-   Gray-Scott (deterministic) ([SBML](models/ch09-gs-det.xml), [SBML-shorthand](models/ch09-gs-det.mod))
+-   Gray-Scott (stochastic) ([SBML](models/ch09-gs-stoch.xml), [SBML-shorthand](models/ch09-gs-stoch.mod))
+-   Schnakenberg (deterministic) ([SBML](models/ch09-sch-det.xml), [SBML-shorthand](models/ch09-sch-det.mod))
+-   Schnakenberg (stochastic) ([SBML](models/ch09-sch-stoch.xml), [SBML-shorthand](models/ch09-sch-stoch.mod))
  
 **Software**
 -   [jax-smfsb](https://github.com/darrenjw/jax-smfsb) - the `jsmfsb` package - for Python and JAX
