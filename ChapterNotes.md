@@ -116,7 +116,7 @@ Code, software and other web links, by chapter
 -   [scala-smfsb](https://github.com/darrenjw/scala-smfsb) - Scala library re-implementing the functionality of the `smfsb` Python package in a fast, efficient, compiled, strongly typed functional programming language
 
 **Web links**
--   [SBML test suite](https://github.com/sbmlteam/sbml-test-suite/blob/master/README.md)
+-   [SBML test suite](https://sbml.org/software/sbml-test-suite/)
     for testing SBML-compliant continuous deterministic simulators. Now also includes the *Discrete stochastic models test suite*, for testing stochastic simulators
 -   [Wikipedia](https://en.wikipedia.org/): [Runge Kutta](https://en.wikipedia.org/wiki/Runge%E2%80%93Kutta_methods)
 
